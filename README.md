@@ -39,5 +39,17 @@ To become a skilled Python Full Stack Developer
 and build useful real-world applications.
 
 ---
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Pavani-dev33&show_icons=true&theme=tokyonight" />
+</p>
 
 <h3 align="center">✨ Learn • Code • Build • Grow ✨</h3>
+<div align="center">
+
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="120"/>
+
+### 🐾 Thanks for visiting my profile!
+
+</div>
