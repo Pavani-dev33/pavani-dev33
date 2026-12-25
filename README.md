@@ -27,6 +27,11 @@
 - **Database:** SQL
 - **Web Development:** HTML, CSS
 - **Tools:** VS Code, Git, GitHub
+- ### 💻 Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,vscode,git,github" />
+</p>
 
 ### 🎯 Career Goal
 
