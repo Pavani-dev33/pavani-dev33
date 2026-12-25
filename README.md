@@ -48,8 +48,12 @@ and build useful real-world applications.
 <h3 align="center">✨ Learn • Code • Build • Grow ✨</h3>
 <div align="center">
 
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="120"/>
+<h2>🌌 EXPLORING THE UNIVERSE OF CODE</h2>
 
-### 🐾 Thanks for visiting my profile!
+<h3>✨ One mind. Endless possibilities.</h3>
+
+<p>💜 Infinite lines of code.</p>
+
+#thanks for visiting my profile!
 
 </div>
