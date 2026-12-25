@@ -1,16 +1,38 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Pavani Ruthala</h1>
 
-<!--
-**Pavani-dev33/pavani-dev33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">🐍 Python Full Stack Developer Trainee</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  💻 Passionate about Software Development
+  <br>
+  🌱 Currently Learning Python & SQL
+  <br>
+  🎯 Aspiring Python Full Stack Developer
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👩‍💻 About Me
+
+- 🎓 BCA Student | 2027 Graduate
+- 💻 Python Full Stack Developer Trainee
+- 🐍 Learning Python Programming
+- 🗄️ Learning SQL & Database Concepts
+- 🚀 Interested in building real-world projects
+- 📚 Always learning and improving my skills
+
+### 🛠️ Technical Skills
+
+- **Programming Language:** Python
+- **Database:** SQL
+- **Web Development:** HTML, CSS
+- **Tools:** VS Code, Git, GitHub
+
+### 🎯 Career Goal
+
+To become a skilled Python Full Stack Developer
+and build useful real-world applications.
+
+---
+
+<h3 align="center">✨ Learn • Code • Build • Grow ✨</h3>
